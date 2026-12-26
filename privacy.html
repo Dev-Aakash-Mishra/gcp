@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ACDS privacy policy describing its use of Google Drive and YouTube data for internal automation.">
+  <title>Privacy Policy | ACDS</title>
+  <style>
+    :root {
+      color-scheme: dark; --bg:#07111f; --panel:#0d1b2e; --line:#1c3554;
+      --blue:#3287ff; --cyan:#63c7ff; --muted:#a9bad0; --white:#f4f8ff;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; padding:32px 20px; background:
+        radial-gradient(ellipse at 12% 0%, #123a6b 0, transparent 38%), var(--bg);
+      color:var(--white); font:15px/1.75 system-ui,-apple-system,Segoe UI,sans-serif;
+    }
+    main { width:min(820px,100%); margin:0 auto; }
+    header { margin-bottom:24px; }
+    .brand { color:var(--cyan); font-weight:800; letter-spacing:.08em; }
+    .panel { padding:clamp(24px,5vw,44px); border:1px solid var(--line); border-radius:20px; background:#0c1a2beF; }
+    h1 { margin:8px 0 4px; font-size:clamp(32px,6vw,46px); letter-spacing:-.04em; }
+    .updated { color:#8198b5; font-size:13px; margin-bottom:28px; }
+    h2 { margin:28px 0 8px; font-size:18px; color:#dcecff; }
+    p, li { color:var(--muted); }
+    ul { padding-left:22px; }
+    a { color:#8dc9ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .notice { padding:14px 16px; border-left:3px solid var(--blue); background:#102746; border-radius:8px; color:#c5d9ef; }
+    footer { margin:20px 0 0; color:#7188a4; font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><a class="brand" href="index.html">ACDS</a></header>
+    <article class="panel">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: December 26, 2026</div>
+
+      <p>
+        This Privacy Policy explains how ACDS ("the tool") handles information
+        when it is used for internal content-management and publishing workflows.
+        ACDS is not offered as a public consumer service.
+      </p>
+
+      <h2>Information accessed</h2>
+      <p>
+        When authorized, ACDS may access Google account data and content needed
+        for its functions, including files and folders selected for workflow
+        management in Google Drive, and YouTube channel information and video
+        details needed to upload and manage publishing tasks.
+      </p>
+
+      <h2>How information is used</h2>
+      <p>Google user data is used only to operate the requested internal workflows, such as:</p>
+      <ul>
+        <li>Listing and managing content files in the configured Google Drive folder.</li>
+        <li>Reading video assets and related metadata for a publishing task.</li>
+        <li>Uploading videos, setting thumbnails, and applying publishing metadata to the authorized YouTube channel.</li>
+        <li>Recording operational results, such as upload status and video identifiers, for workflow tracking.</li>
+      </ul>
+
+      <h2>Storage and security</h2>
+      <p>
+        OAuth credentials and tokens are stored in the environment where the
+        automation is operated. Access to that environment should be limited to
+        authorized operators. Do not publish or share OAuth client secrets,
+        access tokens, refresh tokens, or downloaded user files.
+      </p>
+
+      <h2>Sharing of information</h2>
+      <p>
+        ACDS does not sell Google user data. Google user data is not shared with
+        third parties except as needed to make requests to the Google APIs
+        authorized by the account holder, or where disclosure is required by law.
+        [Keep this statement only if it accurately describes your actual system.]
+      </p>
+
+      <h2>AI and advertising</h2>
+      <p>
+        Google user data obtained through the APIs is not used for advertising.
+        [If your implementation sends any Google user data to an AI model or
+        another processor, disclose that processing here before publishing.]
+      </p>
+
+      <h2>Data retention and deletion</h2>
+      <p>
+        Data and local copies are retained only for as long as needed for the
+        internal workflow. Operators can delete locally stored workflow files
+        and revoke ACDS access from their Google Account security settings.
+        Google account access can be reviewed or revoked at
+        <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+      </p>
+
+      <h2>Your choices</h2>
+      <p>
+        Authorization is optional. You can decline the Google consent request or
+        revoke previously granted access. If access is revoked, features that
+        depend on the relevant Google APIs will stop working.
+      </p>
+
+      <h2>Google API Services</h2>
+      <p>
+        ACDS's use and transfer of information received from Google APIs adheres
+        to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including its Limited Use requirements.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or requests, contact:
+        <a href="mailto:YOUR-CONTACT-EMAIL@example.com">YOUR-CONTACT-EMAIL@example.com</a>.
+        Replace this placeholder with an email address that you monitor.
+      </p>
+
+      <p class="notice">
+        Before publishing: replace the contact email and review every statement
+        so it exactly matches your implementation, especially token storage,
+        retention, and whether any data is sent to other services.
+      </p>
+    </article>
+    <footer><a href="index.html">← Back to ACDS</a></footer>
+  </main>
+</body>
+</html>
